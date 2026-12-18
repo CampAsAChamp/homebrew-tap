@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Tuck</title>
+        <sparkle:bundleIdentifier>local.tuck.WindowManager</sparkle:bundleIdentifier>
+        <item>
+            <title>0.17.0</title>
+            <pubDate>Fri, 18 Dec 2026 11:48:23 -0800</pubDate>
+            <link>https://github.com/CampAsAChamp/homebrew-tap/releases/tag/v0.17.0</link>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/CampAsAChamp/homebrew-tap/releases/download/v0.17.0/Tuck-0.17.0.zip" length="5162852" type="application/octet-stream" sparkle:edSignature="lf/3CiMEo1rrORDz8QxwCFng4M/ILYvm2PZGjwBeNgfeeRcrZwQeOEPlLoK/8V+DToeNkcb/lWTcMPPeWz6oBA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: +EUVbJJUMQN1oBZCp/FCsSMuhCxSzfVluaU3U1mwZ7+WMUak49mN6IbkmTXvzH6IAazgM6+nY8MBvHKVQvf9Cg==
+length: 1302
+-->
