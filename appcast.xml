@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Tuck</title>
         <sparkle:bundleIdentifier>local.tuck.WindowManager</sparkle:bundleIdentifier>
         <item>
-            <title>0.23.0</title>
-            <pubDate>Sat, 19 Dec 2026 02:58:28 +0000</pubDate>
-            <link>https://github.com/CampAsAChamp/homebrew-tap/releases/tag/v0.23.0</link>
-            <sparkle:version>27</sparkle:version>
-            <sparkle:shortVersionString>0.23.0</sparkle:shortVersionString>
+            <title>0.24.0</title>
+            <pubDate>Sat, 19 Dec 2026 03:38:28 +0000</pubDate>
+            <link>https://github.com/CampAsAChamp/homebrew-tap/releases/tag/v0.24.0</link>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>0.24.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/CampAsAChamp/homebrew-tap/releases/download/v0.23.0/Tuck-0.23.0.zip" length="5352498" type="application/octet-stream" sparkle:edSignature="9wfLK0rf+cuDcvaToviME+w7zwTe8YnQ3t3U1SWeT7h4Rzt0mvzKNoRc5XriekQJkq84Q6f0eiDM/l55K+vjDQ=="></enclosure>
+            <enclosure url="https://github.com/CampAsAChamp/homebrew-tap/releases/download/v0.24.0/Tuck-0.24.0.zip" length="5510953" type="application/octet-stream" sparkle:edSignature="885DkKNnLXu44umCKCYu6XZIh0VqahkJ8VGrSIscVGXGxJCsgcRxm7ahLkoul6wWJDZOZRlyfu4mWm8YhkyTBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jGOcHoFMSHfHJmBX5B5AIAu0Z/JzzNYfKgWs5CV6yO/8JvEDS4tP8UxNkADqXfydR75d1NYmbjOJLmrsS2o1CA==
+edSignature: Cf2MXljfWYHRfUuba9gETc+V758tYUZQ/3piHwyxpM+tVw/6n16Lxb90tr7dJID1rgDnAOl4pzx0gheBXbvkBg==
 length: 1302
 -->
