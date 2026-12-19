@@ -1,6 +1,6 @@
 cask "campasachamp-tuck" do
-  version "0.20.0"
-  sha256 "e7917020c18b3edeeb1b3d7a7eb12d261a4671e9749f09a1e2f242c5f82cc628"
+  version "0.21.0"
+  sha256 "1b104630cd88d6eb3467b19ebc26d6b19b6366c6532d161fd68811e82eed9cc2"
 
   url "https://github.com/CampAsAChamp/homebrew-tap/releases/download/v#{version}/Tuck-#{version}.zip"
   name "Tuck"
